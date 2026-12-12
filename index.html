@@ -1327,6 +1327,24 @@ section.mdau{display:grid;grid-template-columns:minmax(0,880px) minmax(280px,360
 section.mdau .hero{font-size:clamp(28px,3.4vw,44px)!important;text-wrap:balance;letter-spacing:-.01em}
 .mdnut{gap:10px}.mdnut .tbn.ico{min-height:48px;padding:12px}
 .mdnut .tbn.ico.chinh{background:var(--ink);border-color:var(--ink);color:var(--card)}
+/* Chính sách bảo mật: mục trên thanh trên và trang #privacy (Sơn 12/12/2026). html.cs = đang mở trang này */
+.congw{display:flex;align-items:center;gap:8px;margin-left:auto}.congw .cong{margin-left:0}.csm{flex:none;text-decoration:none}
+@media(min-width:761px){.tbw{column-gap:14px}}
+.csm[aria-current]{box-shadow:inset 0 0 0 1px var(--brand)}
+#privacy{display:none;padding-block:28px 48px;scroll-margin-top:var(--hdr,80px)}
+html.cs #privacy{display:block}
+html.cs #mg,html.cs .thanh .dai,html.cs .ltp,html.cs .ltg{display:none!important}
+.csbm{max-width:820px;margin:0 auto;padding:36px 40px;font-size:16px;line-height:1.7;overflow-wrap:anywhere}
+.csbm h1{margin:0;font-size:30px;font-weight:800;line-height:1.25;letter-spacing:-.02em;color:var(--ink);outline:0;text-wrap:balance}
+.csbm h2{margin:0 0 10px;font-size:21px;font-weight:700;line-height:1.3;color:var(--ink)}
+.csbm p{margin:0}.csbm .csn{margin-top:8px;color:var(--mut);font-size:15px}
+.csbm ol{margin:24px 0 0;padding-left:1.6em}.csbm li{margin:0 0 12px;padding-left:.3em}.csbm li::marker{font-weight:700}
+.csbm div[lang]{margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.csbm a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){#privacy{padding-block:16px 32px}.csbm{padding:24px 20px}.csbm h1{font-size:24px}.csbm h2{font-size:19px}}
+@media print{.csm{display:none}}
+@media(max-width:560px){.congw{gap:4px}}
+@media(min-width:761px) and (max-width:1300px){.thanh .chang{order:3;flex-basis:100%}}
 
 /* Dạy học luồng số liệu: khung liên thông bên phải, thẻ góc, tô sáng hàng (day-hoc/03-khung-lien-thong.js) */
 tr.ltso{cursor:pointer}
@@ -2229,7 +2247,7 @@ table.pin-dong tbody tr{animation:pinDong .35s var(--mo) both;animation-delay:ca
   <div class="gut"><div class="in tbw">
     <button class="logob" type="button" data-act="trang" data-t="0" aria-label="MITA MAP · màn mở đầu"><svg class="logo" viewBox="0 0 2704.88 600" shape-rendering="geometricPrecision" aria-hidden="true"><rect x="0.00" y="0.00" width="600.00" height="600.00" rx="135.00" style="fill:var(--logoO)"/><path style="fill:var(--logoI)" fill-rule="evenodd" d="M160.1 462 L160.1 216 L223.2 216 L288 353.8 L352.8 216 L415.9 216 L415.9 462 L361.9 462 L361.9 316.6 L320.5 404.6 L255.5 404.6 L214.1 316.6 L214.1 462 Z"/><path style="fill:var(--logoP)" fill-rule="evenodd" d="M420.98 150.15 L471.00 248.17 L521.02 150.15 A56.16 56.16 0 1 0 420.98 150.15 Z M448.54 124.62 A22.46 22.46 0 1 0 493.46 124.62 A22.46 22.46 0 1 0 448.54 124.62 Z"/><path style="fill:var(--logoT);stroke:var(--logoT)" class="lgc" d="M760 430V426.06L767.88 423.3Q781.27 418.97 781.27 400.85V199.15Q781.27 191.27 779.5 186.55Q777.73 181.82 770.24 178.67L760 173.94V170H836.03L908.91 360.67L977.45 170H1055.06V173.94L1048.76 176.3Q1041.27 179.06 1038.52 183.98Q1035.76 188.91 1035.76 196.79V402.82Q1035.76 410.7 1037.73 415.03Q1039.7 419.36 1047.18 422.52L1055.06 426.06V430H956.97V426.06L965.24 422.52Q972.73 419.36 974.7 415.03Q976.67 410.7 976.67 402.82V314.18L977.45 201.52L895.12 430H875.42L789.55 204.27L790.73 302.36V401.64Q790.73 410.3 793.29 415.62Q795.85 420.94 803.33 423.3L812 426.06V430Z M1088.15 430V426.06L1096.03 422.91Q1103.91 420.15 1106.47 415.42Q1109.03 410.7 1109.03 402.82V197.18Q1109.03 189.3 1106.67 184.58Q1104.3 179.85 1096.03 177.09L1088.15 173.94V170H1189.39V173.94L1181.52 177.09Q1173.64 179.85 1171.08 184.58Q1168.52 189.3 1168.52 197.18V402.82Q1168.52 410.7 1171.08 415.23Q1173.64 419.76 1181.52 422.91L1189.39 426.06V430Z M1275.27 430V426.06L1291.42 422.12Q1307.58 418.58 1307.58 402.42V177.88H1274.09Q1259.52 177.88 1253.21 185.56Q1246.91 193.24 1239.82 206.64L1225.64 234.21H1221.7L1223.67 170H1450.97L1452.55 234.21H1448.61L1434.42 206.64Q1427.73 193.24 1421.42 185.56Q1415.12 177.88 1400.55 177.88H1367.06V402.42Q1367.06 418.58 1383.21 422.12L1399.36 426.06V430Z M1479.73 430V426.06L1489.58 422.52Q1497.45 419.36 1501.79 414.83Q1506.12 410.3 1508.88 402.03L1590.03 169.21H1623.52L1703.48 403.61Q1706.64 412.27 1710.58 416.8Q1714.52 421.33 1722.79 424.48L1727.52 426.06V430H1627.45V426.06L1633.36 424.09Q1641.64 420.94 1643.41 415.23Q1645.18 409.52 1642.82 401.64L1624.3 344.91H1536.85L1517.94 400.45Q1515.18 409.12 1516.17 414.24Q1517.15 419.36 1525.42 422.52L1534.09 426.06V430ZM1539.61 337.03H1621.94L1582.15 214.52Z"/><path style="fill:var(--logoM);stroke:var(--logoM)" class="lgc" d="M1890.21 430V426.06L1898.09 423.3Q1911.48 418.97 1911.48 400.85V199.15Q1911.48 191.27 1909.71 186.55Q1907.94 181.82 1900.45 178.67L1890.21 173.94V170H1966.24L2039.12 360.67L2107.67 170H2185.27V173.94L2178.97 176.3Q2171.48 179.06 2168.73 183.98Q2165.97 188.91 2165.97 196.79V402.82Q2165.97 410.7 2167.94 415.03Q2169.91 419.36 2177.39 422.52L2185.27 426.06V430H2087.18V426.06L2095.45 422.52Q2102.94 419.36 2104.91 415.03Q2106.88 410.7 2106.88 402.82V314.18L2107.67 201.52L2025.33 430H2005.64L1919.76 204.27L1920.94 302.36V401.64Q1920.94 410.3 1923.5 415.62Q1926.06 420.94 1933.55 423.3L1942.21 426.06V430Z M2212.85 430V426.06L2222.7 422.52Q2230.58 419.36 2234.91 414.83Q2239.24 410.3 2242 402.03L2323.15 169.21H2356.64L2436.61 403.61Q2439.76 412.27 2443.7 416.8Q2447.64 421.33 2455.91 424.48L2460.64 426.06V430H2360.58V426.06L2366.48 424.09Q2374.76 420.94 2376.53 415.23Q2378.3 409.52 2375.94 401.64L2357.42 344.91H2269.97L2251.06 400.45Q2248.3 409.12 2249.29 414.24Q2250.27 419.36 2258.55 422.52L2267.21 426.06V430ZM2272.73 337.03H2355.06L2315.27 214.52Z M2490.18 430V426.06L2498.06 423.3Q2505.94 420.94 2508.5 416.21Q2511.06 411.48 2511.06 403.61V197.18Q2511.06 189.3 2508.3 184.58Q2505.55 179.85 2497.67 177.09L2490.18 173.94V170H2585.91Q2644.61 170 2670.8 191.47Q2697 212.94 2697 248Q2697 270.45 2686.17 289.17Q2675.33 307.88 2650.52 318.91Q2625.7 329.94 2583.55 329.94H2570.15V402.42Q2570.15 417.79 2585.52 422.52L2597.33 426.06V430ZM2570.15 322.06H2585.12Q2604.42 322.06 2616.64 315.76Q2628.85 309.45 2634.76 293.7Q2640.67 277.94 2640.67 249.97Q2640.67 221.61 2634.17 205.85Q2627.67 190.09 2615.06 183.98Q2602.45 177.88 2583.55 177.88H2570.15Z"/></svg></button>
     <nav class="chang" id="chang" aria-label="Các chặng"></nav>
-    <div class="cong" id="cong"></div>
+    <div class="congw"><a class="tbn ico csm" id="cs-menu" href="#privacy" aria-label="Chính sách bảo mật" data-tip="Chính sách bảo mật"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3"/><path d="M12 11m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"/><path d="M12 12l0 2.5"/></svg></a><div class="cong" id="cong"></div></div>
   </div></div>
   <div class="dai gut"><div class="in dgw" id="dai" aria-label="Giả định"></div></div>
 </header>
@@ -2239,6 +2257,24 @@ table.pin-dong tbody tr{animation:pinDong .35s var(--mo) both;animation-delay:ca
 <div class="gut" id="mg"><div class="in">
   <main id="trang"></main>
 </div></div>
+
+<!-- Chính sách bảo mật (địa chỉ #privacy). Chữ giữ nguyên theo Sơn 12/12/2026. Bật, tắt ở khung/chinh-sach.js; máy tắt JavaScript vẫn đọc được. -->
+<section id="privacy" class="gut" aria-labelledby="cs-t"><div class="in"><article class="the csbm">
+  <h1 id="cs-t" tabindex="-1">Chính sách bảo mật – AMITA Đăng Bài</h1>
+  <p class="csn">Cập nhật: 12/12/2026</p>
+  <ol>
+    <li>Ứng dụng "AMITA Đăng Bài" là công cụ nội bộ của Công ty TNHH AMITA Việt Nam, dùng để đăng video và bài viết theo lịch lên các kênh YouTube và fanpage Facebook do chính công ty quản lý.</li>
+    <li>Ứng dụng chỉ dùng quyền truy cập do chủ tài khoản cấp để đăng nội dung do chủ tài khoản soạn. Ứng dụng không đọc, lưu trữ hay thu thập dữ liệu cá nhân của người xem hay người dùng khác.</li>
+    <li>Chúng tôi không bán, chia sẻ hay tiết lộ dữ liệu cho bên thứ ba.</li>
+    <li>Chủ tài khoản có thể thu hồi quyền truy cập bất kỳ lúc nào tại trang quản lý bảo mật của tài khoản Google (<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>) và Facebook.</li>
+    <li>Liên hệ: <a href="mailto:vuthachson@gmail.com">vuthachson@gmail.com</a></li>
+  </ol>
+  <div lang="en">
+    <h2>Privacy Policy – AMITA Dang Bai</h2>
+    <p>AMITA Dang Bai is an internal tool of AMITA Vietnam Co., Ltd. used to schedule and publish content to YouTube channels and Facebook Pages managed by the company. It uses only the access granted by the account owner to publish content the owner prepared. It does not collect, store, sell or share personal data of viewers or other users, and does not disclose data to third parties. The account owner can revoke access at any time at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>. Contact: <a href="mailto:vuthachson@gmail.com">vuthachson@gmail.com</a></p>
+  </div>
+</article></div></section>
+<noscript><style>#privacy{display:block}</style></noscript>
 
 <div class="modal" id="stm" hidden>
   <div class="mbox hvbox stbox" id="stb" role="dialog" aria-modal="true" aria-labelledby="st-t"></div>
@@ -3264,7 +3300,7 @@ function err(t){const e=$('#err');if(e)e.textContent=t}
 function refocus(sel){const e=document.querySelector(sel);if(e){e.focus();const v=e.value.length;try{e.setSelectionRange(v,v)}catch(x){}}}
 function nenLop(){const h=document.documentElement;h.classList.toggle('lop',ui.lop);h.classList.toggle('ketoan',ui.xem==='ketoan')}
 // Vẽ lại toàn bộ: thanh trên, trang đang xem, ngăn kéo
-function render(){nenLop();
+function render(){nenLop();if(csVe())return;
  if(location.hash==='#kiem-thu'){$('#trang').innerHTML=ktHtml();veThanh();return}
  veThanh();veTrang();drwRender();save();luuMay()}
 // Tính lại sau khi sửa một ô: giữ chỗ cuộn của trang và ngăn kéo, đặt lại con trỏ vào ô đang gõ
@@ -3300,7 +3336,7 @@ const trangCo=id=>!!TRANG[id]&&!anCh(TRANG[id].c);
 const dsTrang=()=>THU_TU.filter(trangCo);
 const trangKe=id=>{const L=dsTrang(),i=L.indexOf(id);return i>=0&&i<L.length-1?L[i+1]:null};
 // Đang đi tuần tự (lần đầu): chỉ mở được màn mở đầu và 1.1
-function denTrang(id){if(!trangCo(id))id=TRANG[id]&&(TRANG[id].c===3||TRANG[id].c===4)?'5.1':'1.1';
+function denTrang(id){csRoi();if(!trangCo(id))id=TRANG[id]&&(TRANG[id].c===3||TRANG[id].c===4)?'5.1':'1.1';
  if(tuanTu()&&id!=='0')id='1.1';
  // Rời 1.1 (đã qua bảng chi phí): nhận mặc định của bảng chi phí, mở các trang báo cáo
  if(ui.trang==='1.1'&&id!=='1.1'&&!tuanTu()){acceptDefault('cs');acceptDefault('m');if(idx(st.max)<idx('kq'))st.max='kq'}
@@ -3593,6 +3629,26 @@ const MXH_IC={youtube:['YouTube','<path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v
 function veChan(){$('#mxh').innerHTML=Object.keys(MXH_IC).map(k=>{const[t,p]=MXH_IC[k],u=MXH[k];
  return '<a class="mxa'+(u?'':' chua')+'"'+(u?' href="'+esc(u)+'" target="_blank" rel="noopener"':' aria-disabled="true"')+' aria-label="'+t+'" data-tip="'+t+'">'+SVG(p,22)+'</a>'}).join('')}
 veChan();
+
+// ==== khung/chinh-sach.js
+// Chính sách bảo mật của ứng dụng AMITA Đăng Bài (Sơn yêu cầu 12/12/2026): trang công khai ở địa chỉ #privacy, mở thẳng được.
+// Nội dung nằm sẵn trong khung.html (id="privacy") để máy đọc trang thấy ngay, không chờ mã chạy. Ở đây chỉ bật, tắt và cuộn tới.
+const CS_DC='#privacy';
+const csMo=()=>location.hash===CS_DC;
+// Gọi đầu mỗi lần vẽ lại. Trả về true khi đang mở trang chính sách (không vẽ trang số liệu).
+function csVe(){const mo=csMo(),h=document.documentElement,truoc=h.classList.contains('cs');h.classList.toggle('cs',mo);
+ const a=$('#cs-menu');if(a){if(mo)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ if(!mo)return false;
+ if(ui.dgp)dgpDong();
+ // Đang ở Lớp học thì ra khỏi Lớp học, slide không che trang này
+ if(ui.lop){ui.lop=false;slLop();slApDung();nenLop()}
+ document.body.classList.remove('mdau');document.title='Chính sách bảo mật · MITA MAP';veThanh();luuMay();
+ if(!truoc){const t=$('#privacy');t.scrollIntoView({block:'start'});$('#cs-t').focus({preventScroll:true})}
+ return true}
+// Rời trang chính sách: bỏ đuôi #privacy khỏi địa chỉ (nút Lùi của trình duyệt vẫn quay lại được)
+function csRoi(){if(!csMo())return;try{history.pushState(null,'',location.pathname+location.search)}catch(e){location.hash=''}csVe()}
+// Bấm bất kỳ nút nào của công cụ khi đang mở trang chính sách: về lại công cụ rồi nút đó chạy như thường
+document.addEventListener('click',e=>{if(csMo()&&e.target.closest&&e.target.closest('[data-act]')){csRoi();render()}},true);
 
 // ==== khung/goi-y.js
 // Gợi ý tên khi rê chuột vào biểu tượng (Sơn 06/12/2026): chỉ hiện chữ, không khung, không chữ đậm. Áp dụng cho mọi nơi:
